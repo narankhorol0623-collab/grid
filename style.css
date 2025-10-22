@@ -1,0 +1,336 @@
+#etseg {
+  display: grid;
+  grid-template-columns: 100px 100px 100px;
+  grid-template-rows: 75px 75px;
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+
+  place-content: center center;
+  grid-template-areas:
+    "ulaan ulbar shar"
+    "gun dund tsaivar";
+  background-color: bisque;
+}
+#all {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+/* .deed {
+  display: grid;
+  grid-template-columns: 50px 50px 50px 400px;
+  /* grid-template-rows: 50px; */
+/* place-content: row center;
+grid-template-areas: "first second third fourth"; */
+/* } */
+/* .child1 {
+  grid-area: first;
+  background-color: rgb(190, 49, 51);
+}
+.child2 {
+  grid-area: first;
+  background-color: rgb(229, 144, 48);
+} */
+.all {
+  border-radius: 3px;
+}
+.huuhed1 {
+  grid-area: ulaan;
+  background-color: rgb(190, 49, 51);
+}
+.huuhed2 {
+  grid-area: ulbar;
+  background-color: rgb(222, 112, 53);
+}
+.huuhed3 {
+  grid-area: shar;
+  background-color: rgb(233, 203, 36);
+}
+.huuhed4 {
+  grid-area: gun;
+  background-color: rgb(77, 98, 190);
+}
+.huuhed5 {
+  grid-area: dund;
+  background-color: rgb(54, 30, 186);
+}
+.huuhed6 {
+  grid-area: tsaivar;
+  background-color: rgb(13, 2, 74);
+}
+.etseg2 {
+  display: grid;
+  grid-template-columns: 100px 100px 100px;
+  grid-template-rows: 75px 75px;
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+  place-content: center center;
+  grid-template-areas:
+    " first first second"
+    "fourth third second";
+  background-color: bisque;
+}
+.first {
+  grid-area: first;
+  background-color: rgb(190, 49, 51);
+}
+.second {
+  grid-area: second;
+  background-color: rgb(222, 112, 53);
+}
+.third {
+  grid-area: third;
+  background-color: rgb(54, 30, 186);
+}
+.fourth {
+  grid-area: fourth;
+  background-color: rgb(77, 98, 190);
+}
+.etseg3 {
+  display: grid;
+  grid-template-columns: 100px 100px 100px;
+  grid-template-rows: 50px 75px 50px;
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+  place-content: center center;
+  grid-template-areas:
+    " first first first"
+    "fourth second second"
+    "third third third";
+  background-color: bisque;
+}
+.child1 {
+  grid-area: first;
+  background-color: rgb(222, 112, 53);
+}
+.child2 {
+  grid-area: second;
+  background-color: rgb(190, 49, 51);
+}
+.child3 {
+  grid-area: third;
+  background-color: rgb(77, 98, 190);
+}
+.child4 {
+  grid-area: fourth;
+  background-color: rgb(54, 30, 186);
+}
+.etseg4 {
+  display: grid;
+  grid-template-columns: 100px 50px 50px 100px;
+  grid-template-rows: 60px 75px 40px;
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+  place-content: center center;
+  grid-template-areas:
+    " first first second second"
+    "fourth third third third"
+    "fifth fifth fifth fifth";
+  background-color: bisque;
+}
+.son1 {
+  grid-area: first;
+  background-color: rgb(222, 112, 53);
+}
+.son2 {
+  grid-area: second;
+  background-color: rgb(190, 49, 51);
+}
+.son3 {
+  grid-area: third;
+  background-color: rgb(77, 98, 190);
+}
+.son4 {
+  grid-area: fourth;
+  background-color: rgb(54, 30, 186);
+}
+.son5 {
+  grid-area: fifth;
+  background-color: rgb(233, 203, 36);
+}
+#etseg5 {
+  display: grid;
+  grid-template-columns: 45px 45px 45px 45px 45px 45px;
+  grid-template-rows: 50px 50px 50px;
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+  place-content: center center;
+  grid-template-areas:
+    "she1 she2 she3 she4 she5 she6"
+    "she7 she8 she9 she10 she11 she12"
+    "she13 she14 she15 she16 she17 she18";
+  background-color: bisque;
+}
+.ulaan {
+  background-color: rgb(190, 49, 51);
+}
+.tsaivar {
+  background-color: rgb(77, 98, 190);
+}
+.gun {
+  background-color: rgb(54, 30, 186);
+}
+.shar {
+  background-color: rgb(233, 203, 36);
+}
+.ulbar {
+  background-color: rgb(222, 112, 53);
+}
+#etseg6 {
+  display: grid;
+  grid-template-columns: repeat(4, 65px);
+  grid-template-rows: repeat(5, 35px);
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+  place-content: center center;
+  grid-template-areas:
+    "he1 he1 he3 he4 "
+    "he5 he6 he7 . "
+    "he9 he9 he7 he12"
+    "he9 he9 he15 ."
+    "he17 he17 he17 he20";
+  background-color: bisque;
+}
+.he1 {
+  grid-area: he1;
+  background-color: rgb(190, 49, 51);
+}
+.he7 {
+  grid-area: he7;
+  background-color: rgb(77, 98, 190);
+}
+.he9 {
+  grid-area: he9;
+  background-color: rgb(233, 203, 36);
+}
+.he17 {
+  grid-area: he17;
+  background-color: rgb(77, 98, 190);
+}
+#etseg7 {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  grid-template-rows: 50px 150px;
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+  place-content: center center;
+  background-color: bisque;
+}
+.child5 {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color: rgb(222, 112, 53);
+}
+.child6 {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  background-color: rgb(190, 49, 51);
+}
+.child7 {
+  grid-row-start: 2;
+  grid-row-end: 3;
+  background-color: rgb(233, 203, 36);
+}
+.child8 {
+  grid-column-start: 2;
+  grid-row-start: 2;
+  grid-row-end: 3;
+  background-color: rgb(77, 98, 190);
+  display: grid;
+  grid-template-columns: repeat(2, 50px);
+  grid-template-rows: repeat(2, 50px);
+  gap: 10px;
+  place-content: center center;
+}
+
+.child9 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  background-color: rgba(222, 112, 53, 0.656);
+}
+.child10 {
+  grid-row-start: 2;
+  grid-row-end: 3;
+  background-color: rgba(233, 204, 36, 0.547);
+}
+.child11 {
+  grid-column-start: 2;
+  grid-row-start: 2;
+  grid-row-end: 3;
+  background-color: rgba(73, 16, 63, 0.702);
+}
+#etseg8 {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  grid-template-rows: repeat(3, 50px);
+  column-gap: 15px;
+  row-gap: 8px;
+  width: 350px;
+  height: 250px;
+  place-content: center center;
+  grid-template-areas:
+    "they1 they2 they3 they4 they5"
+    "they6 they7 they8 they8 they8"
+    "they11 they11 they11 they11 they11";
+  background-color: bisque;
+}
+.they3 {
+  grid-area: they3;
+  background-color: rgb(77, 98, 190);
+}
+.dund {
+  background-color: rgb(13, 2, 74);
+}
+.they8 {
+  grid-area: they8;
+  background-color: rgb(233, 203, 36);
+}
+.they11 {
+  grid-area: they11;
+  background-color: rgb(77, 98, 190);
+}
+#etseg9 {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 60px);
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+  place-content: center center;
+  background-color: bisque;
+}
+.duus1 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  background-color: rgb(233, 203, 36);
+}
+.duus2 {
+  grid-column-start: 1;
+  grid-row-start: 2;
+  grid-row-end: 4;
+  background-color: rgb(77, 98, 190);
+}
+.duus3 {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  background-color: rgb(133, 38, 44);
+}
+.duus4 {
+  grid-column-start: 3;
+  grid-column-end: 4;
+  background-color: rgb(222, 112, 53);
+}
+.duus5 {
+  grid-column-start: 2;
+  grid-row-start: 3;
+  grid-column-end: 3;
+  background-color: rgb(54, 30, 186);
+}
